@@ -1,0 +1,23 @@
+======= PASSWORD SECURITY REPORT =======
+Scan Time: 2025-11-25_12-43-21
+
+Hashed Password (SHA-1): 40BD001563085FC35165329EA1FF5C5ECBDBBEEF
+Final Score: 0/10
+Breached (offline): True
+HIBP count (online): 15123766
+
+---- BASIC CHECKS ----
+Length >= 8:       False
+Has lowercase:     False
+Has uppercase:     False
+Has digits:        True
+Has special chars: False
+
+---- PATTERNS ----
+Repeated characters: False
+Numeric sequence:     123
+Alphabet/keyboard sequence: 123
+Dictionary word found: None
+
+---- PASSWORD AGE ----
+Last used (days): None

@@ -1,0 +1,22 @@
+======= PASSWORD SECURITY REPORT =======
+Scan Time: 2025-11-24_17-52-11
+
+Hashed Password (SHA-1): 82D220DF17CEBF5CE4897D780C354DD5E925C209
+Final Score: 7/10
+Breached: False
+
+---- BASIC CHECKS ----
+Length >= 8:       True
+Has lowercase:     True
+Has uppercase:     True
+Has digits:        False
+Has special chars: False
+
+---- PATTERNS ----
+Repeated characters: False
+Numeric sequence:     None
+Alphabet/keyboard sequence: None
+Dictionary word found: pakistan
+
+---- PASSWORD AGE ----
+Last used (days): None

@@ -1,0 +1,22 @@
+======= PASSWORD SECURITY REPORT =======
+Scan Time: 2025-11-24_17-33-14
+
+Hashed Password (SHA-1): C0B137FE2D792459F26FF763CCE44574A5B5AB03
+Final Score: 0/10
+Breached: True
+
+---- BASIC CHECKS ----
+Length >= 8:       False
+Has lowercase:     True
+Has uppercase:     False
+Has digits:        False
+Has special chars: False
+
+---- PATTERNS ----
+Repeated characters: False
+Numeric sequence:     None
+Alphabet/keyboard sequence: None
+Dictionary word found: None
+
+---- PASSWORD AGE ----
+Last used (days): None

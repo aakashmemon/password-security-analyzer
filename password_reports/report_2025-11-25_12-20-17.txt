@@ -1,0 +1,23 @@
+======= PASSWORD SECURITY REPORT =======
+Scan Time: 2025-11-25_12-20-17
+
+Hashed Password (SHA-1): 38481C967F165FBC53901DCFBD6AACCE4E25080E
+Final Score: 0/10
+Breached (offline): True
+HIBP count (online): 632705
+
+---- BASIC CHECKS ----
+Length >= 8:       True
+Has lowercase:     True
+Has uppercase:     True
+Has digits:        True
+Has special chars: False
+
+---- PATTERNS ----
+Repeated characters: False
+Numeric sequence:     123
+Alphabet/keyboard sequence: 123
+Dictionary word found: pakistan
+
+---- PASSWORD AGE ----
+Last used (days): None

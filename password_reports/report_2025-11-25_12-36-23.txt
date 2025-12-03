@@ -1,0 +1,27 @@
+======= PASSWORD SECURITY REPORT =======
+Scan Time: 2025-11-25 12:36:23.669200
+
+SHA1 (for HIBP): FE7728BC0BFEF24E323957BA9F7874F015C6DAFE
+SHA256 (local log): 26085FAF934C77FA822BD8DE9ACB01C7BBD92CD8BF85F631527713382711513F
+Final Score: 0/10
+Breached - offline DB: False
+HIBP count (online): 365772
+
+---- BASIC CHECKS ----
+Length >= 8:       True
+Has lowercase:     True
+Has uppercase:     True
+Has digits:        True
+Has special chars: True
+
+---- PATTERNS ----
+Repeated characters: False
+Numeric sequence:     123
+Alphabet/keyboard sequence: 123
+Dictionary word found: pakistan
+
+---- PASSWORD AGE ----
+Last used (days): None
+
+---- NOTES ----
+This report contains only hashed password values (no plaintext stored).

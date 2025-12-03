@@ -1,0 +1,27 @@
+======= PASSWORD SECURITY REPORT =======
+Scan Time: 2025-11-28 19:25:32.859468
+
+SHA1 (for HIBP): B9A6E0793E9092D61E8732DC05663132961B1797
+SHA256 (local log): 9BDE56EDE7D09AD1FAC295B08A1D4DDAB90C1E0C51DF220B07E8D01F9A8F1CC5
+Final Score: 0/10
+Breached - offline DB: False
+HIBP count (online): 175089
+
+---- BASIC CHECKS ----
+Length >= 8:       False
+Has lowercase:     False
+Has uppercase:     False
+Has digits:        True
+Has special chars: False
+
+---- PATTERNS ----
+Repeated characters: False
+Numeric sequence:     123
+Alphabet/keyboard sequence: 123
+Dictionary word found: None
+
+---- PASSWORD AGE ----
+Last used (days): None
+
+---- NOTES ----
+This report contains only hashed password values (no plaintext stored).

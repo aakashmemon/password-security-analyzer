@@ -1,0 +1,28 @@
+======= PASSWORD SECURITY REPORT =======
+Generated: 2025-11-24_17-05-15
+
+Hashed Password (SHA-1): 6EECA4E07A56D90E8DE93ADB4CB5E2927BB8504C
+Final Score: 7/10
+Breached: False
+Entropy: 715.94 bits
+
+---- BASIC CHECKS ----
+length: True
+lowercase: True
+uppercase: True
+digits: False
+special: True
+
+---- PATTERN CHECKS ----
+Repeated chars: True
+Alphabet/keyboard sequence: None
+Numeric sequence: None
+Dictionary word: password
+
+---- PASSWORD AGE ----
+Last used: None
+
+---- RECOMMENDATIONS ----
+- Add numbers
+- Avoid repeating characters like 'aa'
+- Remove common word 'password'

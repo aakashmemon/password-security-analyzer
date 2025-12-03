@@ -1,0 +1,16 @@
+timestamp: 2025-11-28 19:28:40.200722
+hashed_sha256: A88C0F19089C70C8041F71CBB0089A0403DD0907113B03646B3850B63E475762
+score: 5
+breached: False
+suggestion_count: 5
+suggestions: ['\x1b[93m🔠 Add uppercase letters\x1b[0m', '\x1b[93m🔡 Add lowercase letters\x1b[0m', '\x1b[93m🔑 Add special characters (!@#$% etc)\x1b[0m', "\x1b[93m❗ Avoid predictable sequence: '123'\x1b[0m", "\x1b[93m❗ Avoid numeric sequence: '123'\x1b[0m"]
+----------------------------------------
+
+
+timestamp: 2025-12-02 13:32:55.580943
+hashed_sha256: 4ED46EFED922917682B01CB63E9ED69B5E371AF2AEFB723CAD16155EE3207815
+score: 0
+breached: True
+suggestion_count: 5
+suggestions: ['\x1b[91m🚨 Change password IMMEDIATELY — found in breached list\x1b[0m', '\x1b[93m🔑 Add special characters (!@#$% etc)\x1b[0m', "\x1b[93m❗ Avoid predictable sequence: '123'\x1b[0m", "\x1b[93m❗ Avoid numeric sequence: '123'\x1b[0m", "\x1b[93m❗ Avoid dictionary word: 'pakistan'\x1b[0m"]
+----------------------------------------

@@ -1,0 +1,30 @@
+======= PASSWORD SECURITY REPORT =======
+Generated: 2025-11-24_17-05-25
+
+Hashed Password (SHA-1): C0B137FE2D792459F26FF763CCE44574A5B5AB03
+Final Score: 0/10
+Breached: True
+Entropy: 32.9 bits
+
+---- BASIC CHECKS ----
+length: False
+lowercase: True
+uppercase: False
+digits: False
+special: False
+
+---- PATTERN CHECKS ----
+Repeated chars: False
+Alphabet/keyboard sequence: None
+Numeric sequence: None
+Dictionary word: None
+
+---- PASSWORD AGE ----
+Last used: None
+
+---- RECOMMENDATIONS ----
+- Increase password length to at least 12 characters
+- Add uppercase letters
+- Add numbers
+- Use special characters
+- This password is compromised — NEVER use it
